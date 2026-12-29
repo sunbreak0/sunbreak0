@@ -3,7 +3,7 @@
   <br><img width="195" height="20" src="https://github.com/user-attachments/assets/b18138c5-86ec-4c72-a889-98eb8c439cff" align="center"  />
 <p align="center">
   <div align="center">
-<p align="left"><br><sub> <b>\\ dust</b> or <b>sun</b>
+<br><sub> <b>\\ ‎ ‎‎ ‎dust</b> or <b>sun</b>. your local weird cryptid
 </p>
 
 
